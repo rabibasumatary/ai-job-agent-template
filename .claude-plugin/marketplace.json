@@ -1,0 +1,12 @@
+{
+  "name": "rabi-job-agent",
+  "description": "AI job application agent: honest, tailored CVs and cover letters",
+  "owner": { "name": "Rabi Basumatary", "url": "https://github.com/rabibasumatary" },
+  "plugins": [
+    {
+      "name": "job-hunt-agent",
+      "source": "./",
+      "description": "Find jobs, score them against your CV, and prepare tailored, ATS-checked applications"
+    }
+  ]
+}

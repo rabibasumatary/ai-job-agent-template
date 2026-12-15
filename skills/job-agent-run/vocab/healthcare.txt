@@ -1,0 +1,76 @@
+# Healthcare, nursing, medicine, therapy and care
+epic ehr
+epic systems
+cerner
+meditech
+orbis
+sap is-h
+allscripts
+athenahealth
+emis web
+systmone
+ehr
+emr
+hl7
+fhir
+icd-10
+icd-11
+cpt coding
+drg coding
+medical coding
+bls
+acls
+pals
+nrp
+cpr certification
+first aid
+phlebotomy
+venipuncture
+cannulation
+iv therapy
+wound care
+triage
+medication administration
+patient assessment
+care planning
+infection control
+palliative care
+dementia care
+intensive care
+icu
+emergency department
+operating theatre
+or nursing
+midwifery
+registered nurse
+rn license
+nclex
+nmc pin
+hcpc registration
+approbation
+facharzt
+gmc registration
+usmle
+plab
+physiotherapy
+occupational therapy
+speech and language therapy
+radiography
+sonography
+ultrasound
+mri
+ct scanning
+pharmacy technician
+caldicott
+hipaa
+safeguarding
+mental health first aid
+cbt
+cognitive behavioural therapy
+dialectical behavior therapy
+motivational interviewing
+case management
+care certificate
+pflegefachkraft
+examen pflege
+altenpflege

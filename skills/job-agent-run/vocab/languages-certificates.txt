@@ -1,0 +1,24 @@
+# Language certificates and test scores
+ielts
+toefl
+toeic
+cambridge c1 advanced
+cambridge c2 proficiency
+cae
+cpe
+goethe-zertifikat
+goethe zertifikat
+testdaf
+telc
+dsh
+ösd
+delf
+dalf
+dele
+siele
+cils
+celi
+jlpt
+hsk
+topik
+duolingo english test

@@ -1,0 +1,63 @@
+# Laboratory science, pharma, biotech, chemistry and clinical research
+gmp
+good manufacturing practice
+glp
+good laboratory practice
+good clinical practice
+ich-gcp
+ich guidelines
+gxp
+computer system validation
+capa
+deviation management
+change control
+sop writing
+hplc
+uplc
+gc-ms
+lc-ms
+mass spectrometry
+nmr
+ftir
+uv-vis
+pcr
+qpcr
+rt-pcr
+elisa
+western blot
+flow cytometry
+facs
+cell culture
+crispr
+cloning
+next-generation sequencing
+ngs
+bioinformatics
+r bioconductor
+microscopy
+confocal microscopy
+lims
+eln
+benchling
+veeva vault
+argus safety
+pharmacovigilance
+regulatory affairs
+ctd
+ectd
+clinical trials
+cra
+clinical research associate
+edc
+medidata rave
+cdisc
+sdtm
+adam
+iso 13485
+iso 17025
+mdr
+ivdr
+fda 21 cfr part 11
+biosafety level 2
+bsl-2
+autoclave

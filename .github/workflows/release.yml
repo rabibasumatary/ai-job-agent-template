@@ -1,0 +1,29 @@
+name: release
+
+# Push a tag like v1.1.0 to publish ready-to-upload skill zips.
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run tests first
+        run: python3 -m unittest discover -s tests
+      - name: Zip each skill folder (folder at the top level, as Claude expects)
+        run: |
+          cd skills
+          for s in job-agent-run job-agent-setup; do
+            zip -r -q "../$s.zip" "$s" -x "*/__pycache__/*"
+          done
+      - uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            job-agent-run.zip
+            job-agent-setup.zip
+          generate_release_notes: true

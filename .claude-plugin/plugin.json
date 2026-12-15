@@ -1,0 +1,21 @@
+{
+  "name": "job-hunt-agent",
+  "version": "1.6.0",
+  "description": "Honest AI job agent for the Claude app: scores jobs against your CV, writes tailored ATS-checked CVs and cover letters, guards against scam and injected postings, preps interviews and drafts follow-ups. You apply yourself.",
+  "author": {
+    "name": "Rabi Basumatary",
+    "url": "https://github.com/rabibasumatary"
+  },
+  "homepage": "https://github.com/rabibasumatary/ai-job-agent-template",
+  "repository": "https://github.com/rabibasumatary/ai-job-agent-template",
+  "license": "MIT",
+  "keywords": [
+    "jobs",
+    "cv",
+    "resume",
+    "cover-letter",
+    "ats",
+    "job-search",
+    "interview-prep"
+  ]
+}

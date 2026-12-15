@@ -1,0 +1,41 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.9", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Unit tests
+        run: python -m unittest discover -s tests -v
+      - name: Example templates have no broken placeholders
+        run: |
+          python skills/job-agent-run/scripts/jobdocs.py check skills/job-agent-setup/assets/templates/letter-template.docx
+          python skills/job-agent-run/scripts/jobdocs.py check skills/job-agent-setup/assets/templates/cv-template.docx
+      - name: Example documents build, pass the ATS check and fit on one page
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq libreoffice-writer poppler-utils > /dev/null
+          S=skills/job-agent-run/scripts T=skills/job-agent-setup/assets/templates
+          mkdir -p out
+          python $S/jobdocs.py letter $T/letter-template.docx out/letter.docx examples/fields.letter.json
+          python $S/jobdocs.py fill   $T/cv-template.docx     out/cv.docx     examples/fields.cv.json
+          python $S/atscheck.py out/cv.docx
+          (cd out && soffice --headless --convert-to pdf cv.docx > /dev/null) && python $S/atscheck.py out/cv.pdf
+          python $S/postingguard.py examples/posting.example.txt
+          python $S/jobdocs.py fill   $T/lebenslauf-vorlage.docx  out/lebenslauf.docx  examples/de/fields.lebenslauf.json
+          python $S/jobdocs.py letter $T/anschreiben-vorlage.docx out/anschreiben.docx examples/de/fields.anschreiben.json
+          python $S/atscheck.py out/lebenslauf.docx
+          cd out && soffice --headless --convert-to pdf letter.docx cv.docx lebenslauf.docx anschreiben.docx > /dev/null
+          for f in letter.pdf cv.pdf lebenslauf.pdf anschreiben.pdf; do
+            pages=$(pdfinfo "$f" | awk '/^Pages:/ {print $2}')
+            echo "$f: $pages page(s)"; test "$pages" -eq 1
+          done

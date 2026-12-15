@@ -1,0 +1,29 @@
+# ── Your real data stays local ─────────────────────────────
+# Filled-in configs and your master CV
+config/*
+!config/README.md
+profile/*
+!profile/README.md
+
+# Your own templates, generated documents and scraper output
+templates/*.docx
+tpl/
+output/
+runs/
+*.pdf
+
+# Secrets
+.env
+*.token
+
+# ── Fictional examples ARE committed ───────────────────────
+!examples/
+!examples/**
+
+# Python / OS
+__pycache__/
+*.pyc
+.DS_Store
+
+# Built skill zips (published as release files instead)
+/*.zip

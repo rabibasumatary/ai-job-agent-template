@@ -1,0 +1,52 @@
+# Design, media, architecture visualisation and creative
+figma
+sketch app
+adobe xd
+photoshop
+illustrator
+indesign
+lightroom
+adobe premiere pro
+premiere pro
+after effects
+final cut pro
+davinci resolve
+capcut
+avid media composer
+cinema 4d
+blender
+autodesk maya
+3ds max
+houdini
+foundry nuke
+zbrush
+substance painter
+rhino 3d
+rhinoceros
+grasshopper
+keyshot
+v-ray
+lumion
+enscape
+twinmotion
+pro tools
+logic pro
+ableton live
+fl studio
+cubase
+ux research
+ui design
+user testing
+usability testing
+design thinking
+wireframing
+prototyping
+typography
+motion graphics
+color grading
+colour grading
+photography
+videography
+storyboarding
+journalism
+ap style

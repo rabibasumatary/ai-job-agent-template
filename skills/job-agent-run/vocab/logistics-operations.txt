@@ -1,0 +1,55 @@
+# Logistics, supply chain, procurement, manufacturing and operations
+sap mm
+sap sd
+sap pp
+sap wm
+sap ewm
+sap le
+sap qm
+sap pm
+sap ariba
+coupa
+oracle scm
+jda
+blue yonder
+manhattan wms
+wms
+tms
+erp
+mrp
+mes
+incoterms
+customs clearance
+atlas customs
+import export
+freight forwarding
+demand planning
+inventory management
+s&op
+kanban
+kaizen
+5s
+tpm
+smed
+oee
+value stream mapping
+poka-yoke
+gemba
+just-in-time
+apics cpim
+apics cscp
+cips
+strategic sourcing
+supplier management
+tendering
+fleet management
+route planning
+cold chain
+iata dgr
+dangerous goods
+cmm measurement
+quality inspection
+heidenhain
+sinumerik
+fanuc
+mazatrol

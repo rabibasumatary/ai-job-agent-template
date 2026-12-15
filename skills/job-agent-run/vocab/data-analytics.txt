@@ -1,0 +1,89 @@
+# Data, analytics and AI
+sql
+mysql
+postgresql
+sql server
+oracle database
+sqlite
+mongodb
+cassandra
+bigquery
+snowflake
+redshift
+databricks
+apache spark
+pyspark
+hadoop
+hive
+apache airflow
+dbt
+etl
+data warehousing
+pandas
+numpy
+scipy
+scikit-learn
+tensorflow
+pytorch
+keras
+xgboost
+hugging face
+langchain
+llamaindex
+rag
+llm
+fine-tuning
+prompt engineering
+machine learning
+deep learning
+computer vision
+nlp
+natural language processing
+time series forecasting
+a/b testing
+power bi
+tableau
+looker
+looker studio
+qlik sense
+qlikview
+metabase
+superset
+google analytics
+ga4
+adobe analytics
+mixpanel
+amplitude
+hotjar
+matomo
+r studio
+rstudio
+ggplot2
+stata
+spss
+sas
+matlab
+eviews
+jupyter
+excel modelling
+alteryx
+knime
+dax
+power automate
+uipath
+automation anywhere
+n8n
+zapier
+make.com
+integromat
+airtable
+chatgpt
+claude ai
+gemini ai
+microsoft copilot
+github copilot
+midjourney
+dall-e
+stable diffusion
+mcp
+apify

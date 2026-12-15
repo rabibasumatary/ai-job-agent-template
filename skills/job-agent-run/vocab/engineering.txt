@@ -1,0 +1,98 @@
+# Mechanical, electrical, civil, automotive and process engineering
+autocad
+autocad electrical
+autocad civil 3d
+civil 3d
+solidworks
+catia
+creo
+ptc creo
+siemens nx
+nx cad
+inventor
+autodesk inventor
+fusion 360
+ansys
+ansys fluent
+abaqus
+comsol
+nastran
+hypermesh
+ls-dyna
+openfoam
+matlab simulink
+simulink
+labview
+plc programming
+siemens tia portal
+tia portal
+step 7
+codesys
+rockwell studio 5000
+allen-bradley
+beckhoff twincat
+scada
+hmi
+eplan
+zuken
+altium
+altium designer
+kicad
+orcad
+cadence
+spice
+ltspice
+pcb design
+fpga
+vhdl
+verilog
+embedded c
+autosar
+can bus
+canoe
+canalyzer
+dspace
+iso 26262
+aspice
+functional safety
+gd&t
+fmea
+dfmea
+pfmea
+ppap
+apqp
+8d
+root cause analysis
+spc
+msa
+iatf 16949
+iso 14001
+iso 45001
+iso 50001
+vda 6.3
+revit
+tekla
+staad pro
+sap2000
+etabs
+robot structural analysis
+dlubal rfem
+bim
+navisworks
+primavera p6
+eurocode
+hoai
+vob
+ped
+atex
+hazop
+p&id
+aspen plus
+aspen hysys
+chemcad
+dcs
+pe license
+professional engineer
+chartered engineer
+ceng
+ingenieur

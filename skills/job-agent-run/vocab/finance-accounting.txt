@@ -1,0 +1,68 @@
+# Finance, accounting, audit, banking, insurance and tax
+ifrs
+us gaap
+gaap
+hgb
+sap fi
+sap co
+sap s/4hana
+s/4hana
+oracle financials
+netsuite
+xero
+quickbooks
+sage 50
+sage accounting
+datev
+lexware
+bloomberg terminal
+refinitiv
+eikon
+factset
+capital iq
+pitchbook
+morningstar direct
+financial modelling
+financial modeling
+dcf
+lbo
+m&a
+variance analysis
+month-end close
+year-end close
+accounts payable
+accounts receivable
+general ledger
+reconciliation
+payroll
+vat returns
+tax returns
+transfer pricing
+consolidation
+cash flow management
+fp&a
+internal audit
+external audit
+sox
+sox compliance
+coso
+aml
+kyc
+basel iii
+solvency ii
+ifrs 9
+ifrs 17
+credit analysis
+underwriting
+actuarial
+cfa
+cfa level i
+acca
+cpa
+cima
+icaew
+cia certification
+frm
+steuerberater
+wirtschaftsprüfer
+bilanzbuchhalter

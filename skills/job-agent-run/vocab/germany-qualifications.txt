@@ -1,0 +1,103 @@
+# German qualifications, licences and certificates (claim checker)
+gesellenbrief
+meisterbrief
+meisterprüfung
+industriemeister
+handwerksmeister
+staatlich geprüfter techniker
+staatlich geprüfte technikerin
+techniker
+fachwirt
+betriebswirt (ihk)
+fachkaufmann
+ihk-abschluss
+ihk-prüfung
+aevo
+ausbildereignung
+ausbildereignungsprüfung
+ausbilderschein
+elektrofachkraft
+elektrofachkraft für festgelegte tätigkeiten
+befähigte person
+sachkundenachweis
+sachkunde nach § 34a
+34a-schein
+staplerschein
+gabelstaplerschein
+kranführerschein
+hubarbeitsbühnenschein
+schweißerprüfung
+schweißerzertifikat
+ersthelfer
+ersthelferausbildung
+brandschutzhelfer
+sicherheitsbeauftragter
+fachkraft für arbeitssicherheit
+sifa
+berufskraftfahrer
+fahrerkarte
+modul 95
+führerschein klasse b
+führerschein klasse c
+führerschein klasse ce
+führerschein klasse c1
+adr-schein
+examinierte pflegefachkraft
+pflegefachfrau
+pflegefachmann
+gesundheits- und krankenpfleger
+gesundheits- und krankenpflegerin
+altenpfleger
+altenpflegerin
+pflegehelfer
+pflegeassistenz
+praxisanleiter
+praxisanleitung
+wundexperte icw
+hygienebeauftragter
+medizinische fachangestellte
+medizinischer fachangestellter
+zahnmedizinische fachangestellte
+pharmazeutisch-technische assistentin
+pharmazeutisch-technischer assistent
+mta
+mtla
+mtra
+notfallsanitäter
+rettungssanitäter
+rettungsassistent
+approbation
+berufserlaubnis
+kenntnisprüfung
+anerkennungsbescheid
+gleichwertigkeitsbescheid
+staatlich anerkannter erzieher
+staatlich anerkannte erzieherin
+kinderpfleger
+sozialassistent
+lehramt
+zweites staatsexamen lehramt
+referendariat
+bilanzbuchhalter (ihk)
+lohnbuchhalter
+steuerfachangestellte
+steuerfachangestellter
+steuerfachwirt
+datev-zertifikat
+ihk-ausbildung
+fachinformatiker für systemintegration
+fachinformatiker für anwendungsentwicklung
+mechatroniker
+industriemechaniker
+elektroniker für betriebstechnik
+anlagenmechaniker shk
+kfz-mechatroniker
+step 7
+s7-300
+s7-1500
+sinamics
+profinet
+profibus
+sap pm
+führungszeugnis
+erweitertes führungszeugnis

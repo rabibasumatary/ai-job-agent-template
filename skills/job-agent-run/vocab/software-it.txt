@@ -1,0 +1,129 @@
+# Software development, IT and infrastructure
+python
+java
+javascript
+typescript
+c++
+c#
+golang
+kotlin
+swift ui
+swiftui
+php
+ruby on rails
+scala
+haskell
+elixir
+perl
+bash
+powershell
+html
+css
+sass
+react.js
+reactjs
+react native
+next.js
+vue.js
+angular
+svelte
+node.js
+express.js
+django
+flask
+fastapi
+spring boot
+.net
+asp.net
+laravel
+symfony
+flutter
+xamarin
+unity engine
+unity3d
+unreal engine
+graphql
+rest api
+grpc
+microservices
+git
+github
+gitlab
+bitbucket
+jenkins
+github actions
+gitlab ci
+circleci
+ci/cd
+docker
+kubernetes
+helm
+terraform
+ansible
+puppet
+chef infra
+aws
+amazon web services
+azure
+microsoft azure
+google cloud
+google cloud platform
+linux
+ubuntu
+red hat
+windows server
+active directory
+vmware
+hyper-v
+nginx
+apache http server
+prometheus
+grafana
+datadog
+splunk
+elasticsearch
+kibana
+redis
+rabbitmq
+apache kafka
+selenium
+cypress
+playwright
+jest
+pytest
+junit
+postman
+sonarqube
+oauth
+saml
+penetration testing
+siem
+soc analyst
+firewall configuration
+cisco ios
+ccna
+ccnp
+comptia a+
+comptia network+
+comptia security+
+cissp
+cism
+ceh
+oscp
+aws certified solutions architect
+aws certified
+azure fundamentals
+az-900
+az-104
+google cloud certified
+ckad
+cka
+itil 4
+servicenow
+zendesk
+freshservice
+sap basis
+sap abap
+abap
+salesforce developer
+apex

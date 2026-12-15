@@ -1,0 +1,3 @@
+# The scripts use only the Python standard library (Python 3.9+).
+# Optional, for rendering documents to PDF and checking the page count:
+#   LibreOffice (soffice) and poppler-utils (pdfinfo)
