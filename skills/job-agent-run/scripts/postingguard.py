@@ -1,6 +1,6 @@
 """Check a job posting before the agent uses it.
 
-No dependencies: Python 3.9+ standard library only.
+No dependencies: Python 3.10+ standard library only.
 
   python3 postingguard.py <posting.txt|posting.html>
 

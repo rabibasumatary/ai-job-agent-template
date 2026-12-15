@@ -1,6 +1,6 @@
 """Check a CV the way an applicant tracking system (ATS) reads it.
 
-No dependencies: Python 3.9+ standard library only (reading a PDF needs
+No dependencies: Python 3.10+ standard library only (reading a PDF needs
 `pdftotext` from poppler-utils).
 
   python3 atscheck.py <cv.docx|cv.pdf> [--keywords "SEO, Google Analytics, Content Planning"]

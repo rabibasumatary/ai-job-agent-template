@@ -1,6 +1,6 @@
 """Flag claims in a generated CV or cover letter that your own files don't support.
 
-No dependencies: Python 3.9+ standard library only.
+No dependencies: Python 3.10+ standard library only.
 
   python3 claimcheck.py <generated.docx|.md|.txt> --source cv.md --source story-bank.md
                         [--template letter-template.docx] [--posting posting.txt]
